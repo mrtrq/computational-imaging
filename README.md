@@ -1,0 +1,1 @@
+Collection of learning materials about computational imaging for stellar objects. I want to dive into this topic after I watch the lecture by Dr. Katie Bouman on [Illuminating the Hidden Universe with Physics and AI - Katie Bouman](https://www.youtube.com/watch?v=vqSFzPgSUq4&t=3122s).J
